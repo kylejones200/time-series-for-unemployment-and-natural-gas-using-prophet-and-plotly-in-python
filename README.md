@@ -11,14 +11,7 @@ This simple project uses Bayesian time series to predict unemployment in the US.
 
 We begin by importing the python modules we will use. For this project, I use `pandas_datareader` to fetch data from the [Federal Reserve Economic Data | FRED](https://fred.stlouisfed.org/).
 
-## About
 
-Place the code for this article in this repository.
-The original article export is saved as `article.md`.
-
-## Files
-
-Add your `.ipynb`, `.py`, `.yaml`, `.js`, `.ts`, or other project files here.
 
 ## Disclaimer
 
